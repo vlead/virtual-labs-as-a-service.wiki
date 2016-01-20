@@ -1,3 +1,3 @@
 Welcome to the lab-as-a-service wiki!
 
-* [[][Review Process]]
+* [[https://github.com/vlead/lab-as-a-service/wiki/Review-Process][Review Process]]
