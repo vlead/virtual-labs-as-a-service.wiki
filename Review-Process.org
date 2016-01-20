@@ -16,6 +16,7 @@
   that are rendered by it , like md or org files.  To find out the line number
   of such files, open them in blame mode. 
 
+** An example of a comment.
   #+BEGIN_EXAMPLE
   commit-id: 35748ee84bf2b25179f3d7cb6212f6049028cb82
 
