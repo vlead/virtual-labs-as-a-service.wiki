@@ -1,0 +1,27 @@
+#+Title:  Workflow for Reviewing the Document
+#+Author: VLEAD(Virtual Labs Engineering and Architecture Division)
+#+EMAIL:  engg@vlead.ac.in
+#+DATE:   [2016-01-19 Tue]
+
+
+* Introduction
+  A process is defined for reviewing the documentation and code in this repository.
+
+* Review
+  To provide review comments by an individual, an issue with the label
+  'review-comments' is opened.  Commit id of the source file is included in the
+  issue.  For each comment, the line number of the source file is included.
+
+  github displays line numbers for all the files except for the files
+  that are rendered by it , like md or org files.  To find out the line number
+  of such files, open them in blame mode. 
+
+  #+BEGIN_EXAMPLE
+  commit-id: 35748ee84bf2b25179f3d7cb6212f6049028cb82
+
+  comment #1
+  src file: src/index.org
+  line number: 55
+  Comment: Please rephrase the sentence and add that the platform has 
+  to contain two outgoing channels for communication with the components.
+  #+END_EXAMPLE
